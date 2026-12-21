@@ -1,12 +1,186 @@
-.companies {
-    display: flex;
-    gap: 20px;
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6fb;
+    color: #252b42;
+    padding: 40px;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: #283593;
+}
+
+/* Company Cards Container */
+.companies {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Individual Company Card */
 .company {
-    height: 100px;
-    width: 200px;
-    border: 1px solid black;
+    background: white;
+    width: 280px;
+    min-height: 190px;
+    border-radius: 14px;
+    padding: 25px;
     margin: 10px;
-    padding: 10px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+.company:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.company h2 {
+    font-size: 21px;
+    color: #283593;
+    margin-bottom: 12px;
+}
+
+.company p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Edit Link */
+.company a {
+    display: inline-block;
+    text-decoration: none;
+    background: #e8eaf6;
+    color: #283593;
+    padding: 8px 18px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.company a:hover {
+    background: #283593;
+    color: white;
+}
+
+/* Delete Button */
+.company form {
+    display: inline-block;
+    margin-left: 8px;
+}
+
+.company button {
+    background: #ffebee;
+    color: #d32f2f;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+}
+
+.company button:hover {
+    background: #d32f2f;
+    color: white;
+}
+
+/* Add Company Button */
+.add-btn {
+    display: block;
+    margin: 35px auto;
+    padding: 13px 25px;
+    background: #283593;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #1a237e;
+}
+
+/* Edit Form */
+.edit-container {
+    max-width: 450px;
+    margin: 60px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.edit-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #283593;
+}
+
+.edit-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.edit-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.edit-container input:focus {
+    outline: none;
+    border-color: #3949ab;
+    box-shadow: 0 0 5px rgba(57, 73, 171, 0.2);
+}
+
+.edit-container button {
+    width: 100%;
+    padding: 12px;
+    background: #283593;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.edit-container button:hover {
+    background: #1a237e;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+
+    .company {
+        width: 100%;
+        margin: 0;
+    }
 }
