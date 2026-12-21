@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Company Info</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <h1>PAGE FOR EDIT</h1>
+
+    <% for (let item of info) { %>
+        <div class="company">
+            <h2><%= item.name %></h2>
+            <p><%= item.work %></p>
+           
+
+         <a href="/edit/<%= item.id %>">Edit</a>
+
+        
+<form method="POST" action="/delete/<%= item.id %>">
+    <button type="submit">Delete</button>
+</form>
+
+        </div>
+    <% } %>
+
+    <a href="/new"><button>Add New Company</button></a>
+</body>
+</html>
